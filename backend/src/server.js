@@ -6,7 +6,7 @@ const PORT = ENV.PORT;
 
 app.get("/api/health", (req, res) => {
     res.status(200).json({ success: true });
-})
+})  
 
 app.listen(PORT,() => {
     console.log("Server is running on PORT:", PORT);
